@@ -1,0 +1,9 @@
+pytest
+pycipher
+tox
+mypy
+# coveralls 3.x requires coverage<7
+coverage<7
+# flake8<5 breaks with importlib-metadata>=5 on Python 3.7
+flake8>=5
+coveralls>=3
