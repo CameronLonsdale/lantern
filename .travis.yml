@@ -5,12 +5,11 @@ python:
 
 # Command to install dependencies
 install:
-  - "pip install -r dev_requirements.txt"
-  - "pip install coveralls"
+  - "pip install --require-hashes -r dev_requirements.txt"
 
 # Command to run tests
 script: 
-  "coverage run --source lantern -m py.test"
+  "coverage run --source lantern -m pytest"
 
 after_success:
   coveralls
